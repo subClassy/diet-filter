@@ -1,8 +1,21 @@
 @import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 :root {
   --background: #ffffff;
   --foreground: #171717;
+}
+
+@font-face {
+  font-family: 'Segoe UI';
+  src: url('/fonts/Segoe UI.ttf') format('ttf');
+}
+
+@font-face {
+  font-family: 'Berlin Sans FB';
+  src: url('/fonts/BRLNSB.ttf') format('ttf');
 }
 
 @theme inline {
@@ -10,6 +23,13 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --color-warm-50: #F9F5E0;
+  --color-warm-100: #F8E3CA;
+  --color-warm-200: #F8D1B4;
+  --color-warm-300: #F7BF9E;
+  --color-warm-400: #F6AD88;
+  --color-warm-500: #F69B72;
+  --color-warm-600: #F5895C;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -20,7 +40,11 @@
 }
 
 body {
-  background: var(--background);
+  /* background: var(--background); */
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Segoe UI', sans-serif;                                              
+}
+
+header {
+  font-family: 'Berlin Sans FB', cursive;
 }

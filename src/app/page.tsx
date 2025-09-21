@@ -32,12 +32,12 @@ export default function Home() {
         <div className="flex flex-col gap-4 w-full">
           {restrictions.length === 0 ? (
             <Link href="/profile">
-              <button className="bg-warm-500 text-warm-50 py-2 rounded-lg shadow hover:bg-warm-600 transition w-full">
+              <button className="w-full bg-warm-500 text-warm-50 py-2 rounded-lg shadow hover:bg-warm-600 transition">
                 ➕ Add Dietary Restrictions
               </button>
             </Link>
           ) : (
-            <button className="bg-warm-500 text-warm-50 py-2 rounded-lg shadow hover:bg-warm-600 transition">
+            <button className="w-full bg-warm-500 text-warm-50 py-2 rounded-lg shadow hover:bg-warm-600 transition">
               📷 Analyze Menu
             </button>
           )}
